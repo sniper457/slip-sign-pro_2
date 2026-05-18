@@ -1,0 +1,8 @@
+{
+  "name": "Slip Sign Pro",
+  "description": "Secure digital attendance and verification for recovery meetings, treatment programs, and courts. Replaces paper slips with reliable, privacy-respecting digital verification and professional reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
